@@ -1,0 +1,20 @@
+{
+  "development": {
+    "dialect": "mssql",
+    "dialectOptions": {
+      "options": {
+        "instanceName": "DESKTOP-LNNAM2U",
+        "trustedConnection": true,
+        "connectionTimeout": 60000
+      }
+    },
+    "host": "localhost",
+    "database": "GenZMart"
+  },
+  "test": {
+  
+  },
+  "production": {
+  }
+}
+
